@@ -1,0 +1,68 @@
+products:
+
+  personal_loan:
+    name: "Personal loan"
+    description: "Short-term unsecured personal loans for salaried and self-employed individuals"
+    provider_example: "Carbon, FairMoney, Branch"
+    min_amount_ngn: 10_000
+    max_amount_ngn: 500_000
+    min_tenor_days: 30
+    max_tenor_days: 100
+    interest_rate_monthly: 0.05
+    approve_threshold: 0.65
+    refer_threshold: 0.45
+    income_multiple: 3.0
+    target_customers:
+      - salaried_employee
+      - self_employed
+    key_risk_signals:
+      - income_stability
+      - existing_debt_burden
+      - transaction_velocity
+      - airtime_consistency
+
+
+  bnpl:
+    name: "Buy Now Pay Later"
+    description: "Short-term retail credit linked to specific purchase transactions"
+    provider_example: "CredPal, Kredivo, CDcare"
+    min_amount_ngn: 5_000
+    max_amount_ngn: 100_000
+    min_tenor_days: 14
+    max_tenor_days: 90
+    interest_rate_monthly: 0.035
+    approve_threshold: 0.60
+    refer_threshold: 0.40
+    income_multiple: 0.5
+    target_customers:
+      - salaried_employee
+      - student
+      - self_employed
+    key_risk_signals:
+      - spending_behaviour
+      - repayment_history
+      - device_consistency
+      - transaction_recency
+
+  sme_working_capital:
+    name: "SME Working Capital"
+    description: "Business loans for small and medium enterprises needing operational funding"
+    provider_example: "Moniepoint, Fairmoney Business, Sterling Bank SME"
+    min_amount_ngn: 500_000
+    max_amount_ngn: 10_000_000
+    min_tenor_days: 30
+    max_tenor_days: 365
+    interest_rate_monthly: 0.04
+    approve_threshold: 0.70
+    refer_threshold: 0.50
+    income_multiple: 6.0
+    target_customers:
+      - business_owner
+      - trader
+    key_risk_signals:
+      - business_revenue_stability
+      - cash_flow_consistency
+      - industry_risk
+      - business_age
+      - transaction_volume
+      - transaction_volume
